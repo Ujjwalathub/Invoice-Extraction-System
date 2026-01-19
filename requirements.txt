@@ -1,0 +1,11 @@
+torch==2.1.2+cu118
+transformers>=4.37.0
+accelerate
+bitsandbytes
+Pillow
+numpy
+opencv-python-headless
+fuzzywuzzy
+python-Levenshtein
+ollama
+streamlit>=1.28.0
